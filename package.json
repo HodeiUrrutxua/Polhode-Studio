@@ -1,0 +1,30 @@
+{
+  "name": "polhode-studio",
+  "version": "1.0.0",
+  "description": "Interactive 3D web studio for torque-free rigid spacecraft attitude dynamics (polhodes, herpolhodes, Poinsot's ellipsoids, axoids, and energy dissipation).",
+  "author": "Hodei Urrutxua",
+  "license": "GPL-3.0-or-later",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gifenc": "^1.0.3",
+    "lucide-react": "^1.83.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
